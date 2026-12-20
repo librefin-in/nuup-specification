@@ -11,7 +11,7 @@ This is a USSD Menu specification and subject to change over time. Single Menu i
 Selection|Description
 ---------|-----------
 1|Send Money
-2|Request Money
+2|Request Money (discontinued for P2P)
 3|Check Balance
 4|My Profile
 5|Pending Requests
@@ -53,10 +53,16 @@ Needs:
 
 - Dial `*99*1*5#` -> `IFSC` -> `AccountNumber` -> `REMARKS` -> `UPIPIN`
 
-## 2 Request Money (Raise Collect Request)
+## 2 Request Money (P2P Collect discontinued)
 
-- Dial `*99*2*MOBILE*AMOUNT*REMARK*1#`
-- Dial `*99*2*VPA*AMOUNT*REMARK*1#`
+NPCI discontinued UPI Collect for person-to-person (P2P) transactions effective 1 October 2025 under circular NPCI/UPI/OC/220/2025-26.
+
+In one live `*99#` menu check on 20 December 2026, the menu skipped option 2 and went directly from 1 to 3.
+
+The following formats are historical.
+
+- `*99*2*MOBILE*AMOUNT*REMARK*1#`
+- `*99*2*VPA*AMOUNT*REMARK*1#`
 
 ## 3 Check Balance
 
