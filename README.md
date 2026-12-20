@@ -24,7 +24,8 @@ Needs:
 
 1. MOBILENUMBER: Mobile Number of the beneficiary with `*99#` service enabled and configured with a mobilenumber@upi VPA.
 2. UPIPIN: Current UPI PIN
-3. REMARKS: Remarks for the transaction. Set to `1` to disable.
+3. AMOUNT: Amount to send.
+4. REMARKS: Remarks for the transaction. Set to `1` to disable.
 
 - Dial `*99*1*1*MOBILENUMBER*AMOUNT*REMARKS` -> `UPIPIN` -> `2` to make transaction and exit.
 - Dial `*99*1*1*MOBILENUMBER*AMOUNT*REMARKS` -> `UPIPIN` -> `1` to make transaction and save mobile number as beneficiary.
@@ -35,7 +36,8 @@ Needs:
 
 1. VPA: UPI VPA of the beneficiary.
 2. UPIPIN: Current UPI PIN
-3. REMARKS: Remarks for the transaction. Set to `1` to disable.
+3. AMOUNT: Amount to send.
+4. REMARKS: Remarks for the transaction. Set to `1` to disable.
 
 - Dial `*99*1*3*VPA*AMOUNT*REMARKS` -> `UPIPIN` -> `2` to make transaction and exit.
 - Dial `*99*1*3*VPA*AMOUNT*REMARKS` -> `UPIPIN` -> `1` to make transaction and save mobile number as beneficiary.
@@ -45,7 +47,8 @@ Needs:
 Needs:
 
 1. ID: Beneficiary ID
-2. REMARKS: Remarks for the transaction. Set to `1` to disable.
+2. AMOUNT: Amount to send.
+3. REMARKS: Remarks for the transaction. Set to `1` to disable.
 
 - Dial `*99*1*4*ID*AMOUNT*1*REMARKS` -> `UPIPIN` to make transaction and exit.
 
@@ -102,7 +105,7 @@ Dial `*99*6*1#` to get a list of recent transactions.
 
 ## 6.2 Transactions/Rewards 
 
-Dial `*99*6*2# to get a list of recent rewards.
+Dial `*99*6*2#` to get a list of recent rewards.
 
 ## 7.1 Set/Forgot UPI PIN
 
