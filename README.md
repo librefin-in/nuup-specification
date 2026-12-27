@@ -11,7 +11,7 @@ This is a USSD Menu specification and subject to change over time. Single Menu i
 Selection|Description
 ---------|-----------
 1|Send Money
-2|Request Money
+2|Request Money^
 3|Check Balance
 4|My Profile
 5|Pending Requests
@@ -53,8 +53,7 @@ Needs:
 
 - Dial `*99*1*5#` -> `IFSC` -> `AccountNumber` -> `REMARKS` -> `UPIPIN`
 
-## 2 Request Money (Raise Collect Request)
-
+## 2 Request Money (Raise Collect Request)^
 - Dial `*99*2*MOBILE*AMOUNT*REMARK*1#`
 - Dial `*99*2*VPA*AMOUNT*REMARK*1#`
 
@@ -130,6 +129,7 @@ Needs:
 - https://www.npci.org.in/what-we-do/99/live-members for list of supported ISPs, languages, and banks. 
 - Notably, *Jio is not a supported provider*. 
 - Also see the [NPCI FAQ](https://www.npci.org.in/what-we-do/99/faqs) regarding the same.
+- ^ This option is not present in all telecom-bank combinations.
 
 ## Implementation Notes
 
